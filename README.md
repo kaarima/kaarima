@@ -14,7 +14,7 @@
 engineering student @ insat 🇹🇳 · professional robot babysitter<br/>
 <br/>
 interned @ th ingolstadt & valeo · <br/>
-when the code won't compile: 🏐 volleyball · ♟️ chess · 💃 dance
+when the code won't compile: 🏐 volleyball · ♟️ chess ·
 
 <br/>
 
