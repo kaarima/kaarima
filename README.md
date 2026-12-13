@@ -13,7 +13,7 @@
 
 engineering student @ insat 🇹🇳 · professional robot babysitter<br/>
 <br/>
-interned @ th ingolstadt & valeo · won a robotics challenge once and won't shut up about it 🏆<br/>
+interned @ th ingolstadt & valeo · <br/>
 when the code won't compile: 🏐 volleyball · ♟️ chess · 💃 dance
 
 <br/>
