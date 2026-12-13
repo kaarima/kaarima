@@ -5,17 +5,16 @@
 <p align="center">
   <a href="https://linkedin.com/in/karima-boussetta-597136317"><img src="https://img.shields.io/badge/linkedin-f6d5f7?style=flat-square&logo=linkedin&logoColor=5b4b6b&labelColor=f6d5f7" /></a>
   <a href="https://huggingface.co/Kimaa6"><img src="https://img.shields.io/badge/hugging%20face-fbe7c6?style=flat-square&logo=huggingface&logoColor=5b4b6b" /></a>
-  <a href="https://kaggle.com/karimaboussetta"><img src="https://img.shields.io/badge/kaggle-c7e9f5?style=flat-square&logo=kaggle&logoColor=5b4b6b" /></a>
 </p>
 
 <br/>
 
 ### ˚₊‧ about ‧₊˚
 
-engineering student @ insat 🇹🇳 · robots, vision & embedded ai<br/>
-i like building ai from scratch, not just calling apis ✧<br/>
-interned @ th ingolstadt & valeo ·<br/>
-off-screen: 🏐 volleyball · ♟️ chess 
+engineering student @ insat 🇹🇳 · professional robot babysitter<br/>
+i build ai from scratch because `import solution` felt like cheating ✧<br/>
+interned @ th ingolstadt & valeo · won a robotics challenge once and won't shut up about it 🏆<br/>
+when the code won't compile: 🏐 volleyball · ♟️ chess · 💃 dance
 
 <br/>
 
@@ -23,12 +22,12 @@ off-screen: 🏐 volleyball · ♟️ chess
 
 | | |
 |---|---|
-| 🌷 [world-as-memory](https://github.com/kaarima/world-as-memory) | robots that remember by changing the world |
-| 🎀 [real2sim](https://github.com/kaarima/real2sim) | phone video → mujoco sim, no drama |
-| 🫧 [muti-floor-slam](https://github.com/kaarima/muti-floor-slam) | slam that knows which floor it's on |
-| 🍓 [MotorSense](https://github.com/kaarima/MotorSense) | tiny stm32 board that hears motors get sick |
+| 🌷 [world-as-memory](https://github.com/kaarima/world-as-memory) | robots that leave themselves sticky notes in real life |
+| 🎀 [real2sim](https://github.com/kaarima/real2sim) | film a thing with your phone, the sim pretends it was there |
+| 🫧 [muti-floor-slam](https://github.com/kaarima/muti-floor-slam) | for robots that keep forgetting which floor they're on (relatable) |
+| 🍓 flow-matching policy | teaching a robot to push a T. it's harder than it sounds. please clap |
 
-also sneaking into open source: maniskill · lerobot · jderobot 🐾
+also sneaking into open source: maniskill · lerobot · jderobot 🐾 (be nice to my prs)
 
 <br/>
 
@@ -40,4 +39,12 @@ also sneaking into open source: maniskill · lerobot · jderobot 🐾
 
 <br/>
 
-<p align="center"><sub>still learning, no rush ☁️ thanks for stopping by</sub></p>
+### ˚₊‧ fun facts ‧₊˚
+
+- my stm32 and i are in a situationship 🔌
+- 50% of my commits are "fix", the other 50% are "fix fix" 
+- if the robot works on the first try, i assume the simulation is lying
+
+<br/>
+
+<p align="center"><sub>still learning, no rush ☁️ if my robot bumps into you, it's a feature</sub></p>
