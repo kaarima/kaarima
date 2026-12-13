@@ -38,7 +38,7 @@ also sneaking into open source: maniskill · lerobot · jderobot 🐾 (be nice t
   <br/>
   <img src="https://skillicons.dev/icons?i=ros,opencv,linux,docker,fastapi,githubactions,git&theme=light" />
   <br/><br/>
-  <img src="https://cdn.simpleicons.org/nvidia/c38fd6" height="40" alt="CUDA / Isaac Sim / PhysX" title="CUDA / Isaac Sim / PhysX" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/stmicroelectronics/c38fd6" height="40" alt="STM32" title="STM32" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nxp/c38fd6" height="40" alt="NXP S32K" title="NXP S32K" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/espressif/c38fd6" height="40" alt="ESP32" title="ESP32" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/kicad/c38fd6" height="40" alt="KiCad" title="KiCad" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/huggingface/c38fd6" height="40" alt="LeRobot / VLAs" title="LeRobot / VLAs" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/dassaultsystemes/c38fd6" height="40" alt="SolidWorks" title="SolidWorks" />
+  <img src="https://cdn.simpleicons.org/nvidia/c38fd6" height="40" alt="CUDA / Isaac Sim / PhysX" title="CUDA / Isaac Sim / PhysX" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/stmicroelectronics/c38fd6" height="40" alt="STM32" title="STM32" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/nxp/c38fd6" height="40" alt="NXP S32K" title="NXP S32K" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/espressif/c38fd6" height="40" alt="ESP32" title="ESP32" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/huggingface/c38fd6" height="40" alt="LeRobot / VLAs" title="LeRobot / VLAs" />&nbsp;&nbsp;<img src="https://cdn.simpleicons.org/dassaultsystemes/c38fd6" height="40" alt="SolidWorks" title="SolidWorks" />
 </p>
 
 <br/>
