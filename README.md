@@ -12,8 +12,8 @@
 ### ˚₊‧ about ‧₊˚
 
 engineering student @ insat 🇹🇳 · professional robot babysitter<br/>
-<br/>
-interned @ th ingolstadt & valeo · <br/>
+i build ai from scratch because `import solution` felt like cheating ✧<br/>
+interned @ th ingolstadt & valeo · won a robotics challenge once and won't shut up about it 🏆<br/>
 when the code won't compile: 🏐 volleyball · ♟️ chess · 💃 dance
 
 <br/>
@@ -25,7 +25,7 @@ when the code won't compile: 🏐 volleyball · ♟️ chess · 💃 dance
 | 🌷 [world-as-memory](https://github.com/kaarima/world-as-memory) | robots that leave themselves sticky notes in real life |
 | 🎀 [real2sim](https://github.com/kaarima/real2sim) | film a thing with your phone, the sim pretends it was there |
 | 🫧 [muti-floor-slam](https://github.com/kaarima/muti-floor-slam) | for robots that keep forgetting which floor they're on (relatable) |
-| 🍓 flow-matching policy | teaching a robot to push a T. it's harder than it sounds. please clap |
+| 🍓 [flowpolicy-from-scratch](https://github.com/kaarima/flowpolicy-from-scratch) | teaching a robot to push a T. it's harder than it sounds. please clap |
 
 also sneaking into open source: maniskill · lerobot · jderobot 🐾 (be nice to my prs)
 
