@@ -18,8 +18,8 @@
 
 engineering student @ insat 🇹🇳 · robots, vision & embedded ai<br/>
 i like building ai from scratch, not just calling apis ✧<br/>
-interned @ th ingolstadt & valeo · 1st place genai × robotics challenge '25<br/>
-off-screen: 🏐 volleyball · ♟️ chess · 💃 dance
+interned @ th ingolstadt & valeo ·
+off-screen: 🏐 volleyball · ♟️ chess 
 
 <br/>
 
