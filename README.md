@@ -12,9 +12,8 @@
 ### ˚₊‧ about ‧₊˚
 
 engineering student @ insat 🇹🇳 · professional robot babysitter<br/>
-i build ai from scratch because `import solution` felt like cheating ✧<br/>
-interned @ th ingolstadt & valeo · won a robotics challenge once and won't shut up about it 🏆<br/>
-when the code won't compile: 🏐 volleyball · ♟️ chess · 💃 dance
+interned @ th ingolstadt & valeo ·<br/>
+when the code won't compile: 🏐 volleyball · ♟️ chess 
 
 <br/>
 
