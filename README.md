@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=18&duration=3500&pause=900&color=C38FD6&center=true&vCenter=true&width=520&lines=robot+learning+girlie+%F0%9F%A4%96%F0%9F%8E%80;sim-to-real%2C+but+make+it+cute;c%2B%2B+enjoyer+since+forever;probably+debugging+an+stm32+rn" />
-</p>
-
-<p align="center">
   <a href="https://linkedin.com/in/karima-boussetta-597136317"><img src="https://img.shields.io/badge/linkedin-f6d5f7?style=flat-square&logo=linkedin&logoColor=5b4b6b&labelColor=f6d5f7" /></a>
   <a href="https://huggingface.co/Kimaa6"><img src="https://img.shields.io/badge/hugging%20face-fbe7c6?style=flat-square&logo=huggingface&logoColor=5b4b6b" /></a>
   <a href="https://kaggle.com/karimaboussetta"><img src="https://img.shields.io/badge/kaggle-c7e9f5?style=flat-square&logo=kaggle&logoColor=5b4b6b" /></a>
@@ -18,7 +14,7 @@
 
 engineering student @ insat 🇹🇳 · robots, vision & embedded ai<br/>
 i like building ai from scratch, not just calling apis ✧<br/>
-interned @ th ingolstadt & valeo ·
+interned @ th ingolstadt & valeo ·<br/>
 off-screen: 🏐 volleyball · ♟️ chess 
 
 <br/>
@@ -43,10 +39,5 @@ also sneaking into open source: maniskill · lerobot · jderobot 🐾
 </p>
 
 <br/>
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=kaarima&show_icons=true&hide_border=true&bg_color=fff5fa&title_color=c38fd6&icon_color=f4a7c4&text_color=5b4b6b&hide_title=true&hide_rank=true" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaarima&layout=compact&hide_border=true&bg_color=fff5fa&title_color=c38fd6&text_color=5b4b6b&hide_title=true" />
-</p>
 
 <p align="center"><sub>still learning, no rush ☁️ thanks for stopping by</sub></p>
