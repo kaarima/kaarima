@@ -27,7 +27,6 @@ when the code won't compile: 🏐 volleyball · ♟️ chess ·
 | 🫧 [muti-floor-slam](https://github.com/kaarima/muti-floor-slam) | for robots that keep forgetting which floor they're on (relatable) |
 | 🍓 [flowpolicy-from-scratch](https://github.com/kaarima/flowpolicy-from-scratch) | teaching a robot to push a T. it's harder than it sounds. please clap |
 
-also sneaking into open source: maniskill · lerobot · jderobot 🐾 (be nice to my prs)
 
 <br/>
 
